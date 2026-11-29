@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none">
-  
-  <circle cx="3" cy="12" r="1.75" fill="#0B7A66"></circle>
-  <circle cx="13" cy="4" r="1.75" fill="#0B7A66"></circle>
-  <path d="M3 10.25 Q8 1 13 5.75" stroke="#0B7A66" stroke-width="1.5" stroke-linecap="round"></path>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="170 258 684 510" role="img"><title>TimeBridge</title><style>.b{fill:#1A1917}.n{fill:#0B7A66}@media (prefers-color-scheme: dark){.b{fill:#F4F2EF}.n{fill:#4FD1B5}}</style><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024"><rect width="1024" height="1024" fill="#fff"/><path d="M462 396 H512 A116 116 0 0 1 512 628 H462 Q396 628 396 562 V462 Q396 396 462 396 Z" fill="#000"/></mask><g mask="url(#m)" class="b"><rect x="194" y="280" width="560" height="150" rx="75"/><rect x="270" y="594" width="560" height="150" rx="75"/></g><path d="M462 430 H512 A82 82 0 0 1 512 594 H462 Q430 594 430 562 V462 Q430 430 462 430 Z" class="n"/></svg>

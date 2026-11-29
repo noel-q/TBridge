@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="./assets/tbridge-banner-1280x320.png" alt="TBridge — noel-q" width="100%" />
+  <img src="./assets/tbridge-banner-1280x320.png" alt="TimeBridge: same moment, different cities" width="100%" />
 </div>
 
 <br>
 
 <img src="https://img.shields.io/badge/noel--quadri-apps--tools-0F6E56?style=flat-square&labelColor=0B3D2E" alt="apps-tools" />
 
-TBridge is a small frontend-only timezone converter for comparing one source date and time across multiple destination cities. It uses IANA timezone IDs and Luxon for DST-aware conversion, with a bundled local city index for fast search.
+TimeBridge (TBridge) is a small frontend-only timezone converter for comparing one source date and time across multiple destination cities. It uses IANA timezone IDs and Luxon for DST-aware conversion, with a bundled local city index for fast search.
 
-![TBridge timezone converter preview](docs/assets/tbridge-screenshot.png)
+![TimeBridge timezone converter preview](docs/assets/tbridge-screenshot.png)
 
 ## Overview
 
