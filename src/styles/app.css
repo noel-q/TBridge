@@ -1,4 +1,4 @@
-/* TBridge in Quiet. Every colour, size, radius, shadow and timing comes from quiet-tokens.css.
+/* TimeBridge in Quiet. Every colour, size, radius, shadow and timing comes from quiet-tokens.css.
    Quiet is Noel's design system: see the quiet-design skill. */
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -34,7 +34,7 @@ input:focus-visible { outline: none; }
 
 .tb-header { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; padding: var(--space-6) 0; }
 .tb-brand { display: inline-flex; align-items: center; gap: var(--space-2); font-size: 15px; line-height: 22px; font-weight: 600; letter-spacing: -0.01em; }
-.tb-brand svg { color: var(--accent); flex: none; }
+.tb-brand svg { flex: none; }
 .tb-header__controls { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
 
 .tb-intro { padding: var(--space-6) 0 var(--space-8); }

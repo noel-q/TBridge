@@ -33,7 +33,7 @@ export function Signature({ version }: { version: string }) {
       onClick={() => setPinned((value) => !value)}
     >
       <span className="tb-sig__square" aria-hidden="true" />
-      <span>TBridge {version}</span>
+      <span>TimeBridge {version}</span>
       <span className="tb-sig__line" aria-live="polite">
         {shown ? 'Made quietly by Noel.' : ''}
       </span>

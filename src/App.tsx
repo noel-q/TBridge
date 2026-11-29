@@ -28,7 +28,7 @@ export default function App() {
       <header className="tb-header">
         <span className="tb-brand">
           <BridgeMark />
-          TBridge
+          TimeBridge
         </span>
 
         <div className="tb-header__controls">
