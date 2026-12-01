@@ -13,23 +13,25 @@ export function DateTimeInput({ state, onChange }: Props) {
       <div className="tb-from">
         <div className="tb-field">
           <label htmlFor="date-input" className="tb-field__label">Date</label>
-          <input
-            id="date-input"
-            type="date"
-            value={state.date}
-            onChange={(e) => onChange({ date: e.target.value })}
-            className="q-input"
-          />
+          <div className="q-field">
+            <input
+              id="date-input"
+              type="date"
+              value={state.date}
+              onChange={(e) => onChange({ date: e.target.value })}
+            />
+          </div>
         </div>
         <div className="tb-field">
           <label htmlFor="time-input" className="tb-field__label">Time</label>
-          <input
-            id="time-input"
-            type="time"
-            value={state.time}
-            onChange={(e) => onChange({ time: e.target.value })}
-            className="q-input"
-          />
+          <div className="q-field">
+            <input
+              id="time-input"
+              type="time"
+              value={state.time}
+              onChange={(e) => onChange({ time: e.target.value })}
+            />
+          </div>
         </div>
         <div className="tb-field">
           <label htmlFor="source-tz" className="tb-field__label">Time zone</label>
